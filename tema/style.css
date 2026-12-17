@@ -1,0 +1,138 @@
+/* Tipografia */
+@font-face{font-family:'Rethink Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url('../fonts/RethinkSans_wght__1-english.woff2') format('woff2');unicode-range:U+0-A0,U+A2-A9,U+AC-AE,U+B0-B7,U+B9-BA,U+BC-BE,U+D7,U+F7,U+2000-206F,U+2074,U+20AC,U+2122,U+2190-21BB,U+2212,U+2215,U+F8FF,U+FEFF,U+FFFD}
+@font-face{font-family:'Rethink Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url('../fonts/RethinkSans_wght__1-rest-latin.woff2') format('woff2');unicode-range:U+A1,U+AA-AB,U+AF,U+B8,U+BB,U+BF-D6,U+D8-F6,U+F8-FF,U+131,U+152-153,U+2B0-2FF}
+@font-face{font-family:'Rethink Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url('../fonts/RethinkSans_wght__1-latin-extended-a.woff2') format('woff2');unicode-range:U+100-130,U+132-151,U+154-17F}
+
+:root{--ink:#000;--muted:#575757;--accent:#f45f00;--line:rgba(0,0,0,.1);--pad:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:500 16px/1.2 'Rethink Sans',system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:inherit}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,figure{font-weight:500}
+section,[id]{scroll-margin-top:58px}
+
+/* Navegação: telemóvel */
+.nav{position:fixed;inset:0 0 auto;z-index:10;background:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;height:58px;padding:0 16px}
+.bar a{text-decoration:none}
+.name{font-size:22px;font-weight:600;letter-spacing:-.01em}
+.bar .mail{display:none}
+.toggle{font:inherit;font-size:13px;background:none;border:0;color:inherit;cursor:pointer;padding:8px 0}
+#menu{display:none;padding:0 16px 32px;border-top:1px solid var(--line);font-size:13px}
+.open #menu{display:block;max-height:calc(100vh - 58px);overflow:auto}
+#menu li{margin-top:24px}
+#menu a{text-decoration:none}
+#menu sup{font-size:10px;line-height:0;color:var(--muted);margin-left:1px}
+#menu .mail{display:block;margin-top:40px;text-decoration:underline}
+#menu .mail br,#menu .mail span{display:none}
+#menu a:hover{color:var(--muted)}
+#menu a:hover sup{color:var(--accent)}
+
+/* Página */
+.page{padding-top:58px}
+.hero img{width:100%;height:262px;object-fit:cover}
+.two-col{display:grid;gap:24px}
+.about{padding:32px var(--pad) 64px}
+.about h1{font-size:30px;line-height:1.1}
+.text{color:var(--muted);line-height:1.2}
+.text p+p{margin-top:10px}
+.contents{padding:48px var(--pad) 64px;border-top:1px solid var(--line)}
+.contents h2{font-size:24px}
+.contents ol{font-size:24px;line-height:1.2}
+.contents li+li{margin-top:10px}
+.contents a{text-decoration:none}
+.contents span{color:var(--muted)}
+.contents a:hover{color:var(--muted)}
+.contents a:hover span{color:var(--accent)}
+
+.project{padding:24px var(--pad) 48px;border-top:1px solid var(--line)}
+.intro{gap:10px}
+.project h2{font-size:30px;line-height:1.1;letter-spacing:-.003em}
+.project h2 span{color:var(--accent)}
+.side{margin-top:32px;width:100%}
+.block{margin-top:40px}
+h3{font-size:22px;font-weight:600;letter-spacing:-.01em;margin-bottom:10px}
+figure img{width:100%}
+figure img.crop{height:var(--h);object-fit:cover;object-position:left top}
+.caption{color:var(--muted);margin-top:10px;max-width:516px}
+
+.features .items{display:grid;gap:40px}
+.features h4{font-size:15px;font-weight:700;margin-bottom:4px}
+.features p{color:var(--muted)}
+
+.phones{display:flex;flex-direction:column;align-items:center;gap:40px;padding:32px 20px;background:var(--bg);border-radius:22px;overflow:hidden}
+.phone{width:228px;flex:none}
+.phone img{width:100%}
+.framed .phone{border:6px solid #000;border-radius:28px;overflow:hidden;width:240px}
+
+.grid{display:grid;gap:32px}
+.grid img{width:100%;aspect-ratio:467/295;object-fit:cover;border:1px solid #f1f1f1}
+.grid h4{font-size:13px;font-weight:500;margin-top:10px}
+.grid p{font-size:13px;color:var(--muted);margin-top:6px}
+
+footer{border-top:1px solid var(--line)}
+.sign{display:flex;flex-direction:column;align-items:flex-start;gap:24px;padding:48px var(--pad) 32px;font-size:15px}
+.sign p{font-size:30px}
+.sign a:last-child{text-decoration:none}
+.legal{display:flex;justify-content:space-between;gap:16px;padding:32px var(--pad);border-top:1px solid var(--line);font-size:13px}
+
+/* Tablet */
+@media (min-width:800px){
+  :root{--pad:32px}
+  section,[id]{scroll-margin-top:87px}
+  .bar{height:44px;padding:0 var(--pad);font-size:13px}
+  .name{font-size:13px;font-weight:500}
+  .bar .mail{display:block}
+  .toggle,#menu .mail{display:none}
+  #menu,#menu .mail{display:none}
+  #menu{display:block;border-bottom:1px solid var(--line);padding:0 var(--pad)}
+  #menu ul{display:flex;justify-content:space-between;align-items:center;height:42px}
+  #menu li{margin:0}
+  .page{padding-top:87px}
+  .hero img{height:540px}
+  .two-col{grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+  .about{grid-template-columns:316px 1fr;padding-bottom:80px}
+  .about h1{font-size:45px}
+  .contents{padding:32px var(--pad) 72px}
+  .contents h2,.contents ol{font-size:26px}
+  .project{padding-bottom:80px}
+  .project h2{font-size:45px}
+  .block{margin-top:70px}
+  .side{margin-top:24px}
+  .phones{flex-direction:row;justify-content:center;align-items:flex-start;gap:clamp(16px,4vw,55px);height:500px;padding:26px 24px 0}
+  .phone{flex:0 1 228px;width:auto;min-width:0;margin-top:16px}
+  .framed .phone{flex-basis:213px;width:auto;margin-top:0}
+  .grid{grid-template-columns:1fr 1fr}
+  figure img.crop{height:auto}
+  .sign{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:32px 72px}
+  .sign p{font-size:45px;margin-right:auto}
+}
+
+/* Computador */
+@media (min-width:1280px){
+  section,[id]{scroll-margin-top:0}
+  body{display:block}
+  .nav{position:fixed;inset:0 auto 0 0;width:250px;overflow:auto}
+  .bar{display:block;height:96px;padding:30px 32px 0;border-bottom:1px solid var(--line)}
+  .name{font-size:30px}
+  .bar .mail{display:none}
+  #menu{border:0;padding:24px 0;font-size:15px}
+  #menu ul{display:block;height:auto;padding:0 32px 20px;border-bottom:1px solid var(--line)}
+  #menu li+li{margin-top:10px}
+  #menu sup{display:block;line-height:12px;margin:0;vertical-align:baseline;top:0}
+  #menu .mail{display:block;margin:24px 32px 0;color:var(--muted)}
+  #menu .mail br,#menu .mail span{display:inline}
+  .page{padding:0 0 0 250px}
+  .about{grid-template-columns:419px 1fr;font-size:18px}
+  .about h1{font-size:60px;letter-spacing:-.006em}
+  .text,.features p,.caption{font-size:18px}
+  .contents h2,.contents ol{font-size:30px}
+  .project{max-width:1030px;padding-bottom:100px}
+  .project h2{font-size:60px}
+  .sign{padding-left:40px;padding-right:40px}
+  .sign p{font-size:60px;margin-right:0}
+  .legal{padding-left:40px;padding-right:40px}
+}

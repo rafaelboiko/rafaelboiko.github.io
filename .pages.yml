@@ -1,0 +1,104 @@
+# Configuração do editor visual (https://app.pagescms.org)
+media:
+  input: media
+  output: media
+  categories: [image]
+  rename: safe
+
+content:
+  - name: site
+    label: Portfolio
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: site
+        label: Definições
+        type: object
+        fields:
+          - { name: nome, label: Nome, type: string }
+          - { name: email, label: Email, type: string }
+          - { name: titulo, label: Título da página, type: string }
+          - { name: descricao, label: Descrição, type: text }
+          - { name: idioma, label: Idioma, type: string }
+          - { name: dominio, label: Domínio, type: string }
+          - { name: indexar, label: Permitir motores de pesquisa, type: boolean }
+      - name: capa
+        label: Imagem de capa
+        type: object
+        fields:
+          - { name: imagem, label: Imagem, type: image }
+          - { name: alt, label: Descrição da imagem, type: string }
+      - name: sobre
+        label: Sobre mim
+        type: object
+        fields:
+          - { name: titulo, label: Título, type: string }
+          - { name: texto, label: Texto (linha em branco separa parágrafos), type: text }
+      - { name: indice_titulo, label: Título do índice, type: string }
+      - name: projetos
+        label: Projetos
+        type: object
+        list: true
+        fields:
+          - { name: ancora, label: Identificador no endereço (sem espaços), type: string, required: true }
+          - { name: nome_menu, label: Nome no menu, type: string, required: true }
+          - { name: titulo, label: Título, type: string, required: true }
+          - { name: texto, label: Texto, type: text }
+          - { name: imagem_lateral, label: Imagem junto ao texto, type: image }
+          - name: blocos
+            label: Blocos
+            type: block
+            list: true
+            blocks:
+              - name: imagem
+                label: Imagem
+                fields:
+                  - { name: titulo, label: Título, type: string }
+                  - { name: imagem, label: Imagem, type: image }
+                  - { name: alt, label: Descrição da imagem, type: string }
+                  - { name: altura_telemovel, label: Altura de corte no telemóvel (0 = reduzir), type: number }
+                  - { name: legenda, label: Legenda, type: text }
+              - name: ecras
+                label: Ecrãs de telemóvel
+                fields:
+                  - { name: titulo, label: Título, type: string }
+                  - { name: fundo, label: Cor de fundo (hex), type: string }
+                  - { name: moldura, label: Desenhar moldura, type: boolean }
+                  - name: ecras
+                    label: Ecrãs
+                    type: object
+                    list: true
+                    fields:
+                      - { name: imagem, label: Imagem, type: image }
+                      - { name: alt, label: Descrição da imagem, type: string }
+                  - { name: legenda, label: Legenda, type: text }
+              - name: destaques
+                label: Destaques
+                fields:
+                  - { name: titulo, label: Título, type: string }
+                  - name: itens
+                    label: Itens
+                    type: object
+                    list: true
+                    fields:
+                      - { name: titulo, label: Título, type: string }
+                      - { name: texto, label: Texto, type: text }
+              - name: grelha
+                label: Grelha de imagens
+                fields:
+                  - name: itens
+                    label: Itens
+                    type: object
+                    list: true
+                    fields:
+                      - { name: imagem, label: Imagem, type: image }
+                      - { name: titulo, label: Título, type: string }
+                      - { name: texto, label: Texto, type: text }
+      - name: rodape
+        label: Rodapé
+        type: object
+        fields:
+          - { name: contacto, label: Texto antes do email, type: string }
+          - { name: topo, label: Voltar ao topo, type: string }
+          - { name: direitos, label: Direitos, type: string }

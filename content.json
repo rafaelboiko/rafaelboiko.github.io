@@ -1,0 +1,277 @@
+{
+  "site": {
+    "nome": "Rafael Boiko",
+    "email": "hello@rafaelboiko.com",
+    "titulo": "Rafael Boiko | Product Designer & UI/UX Portfolio",
+    "descricao": "Portfolio of Rafael Boiko, product designer based in Lisbon. Showcasing UI/UX projects, design systems, digital products, packaging, and branding — blending usability, aesthetics, and business impact.",
+    "idioma": "en",
+    "dominio": "www.rafaelboiko.com",
+    "indexar": false
+  },
+  "capa": {
+    "imagem": "media/hero.webp",
+    "alt": "Snow covered mountain above a pine forest"
+  },
+  "sobre": {
+    "titulo": "About me",
+    "texto": "I’m a product designer passionate about crafting clean, intuitive interfaces. Over the past 10+ years I’ve designed digital products for fintech, health, and e-commerce — always blending usability with strong visual design. I enjoy turning complex problems into simple, engaging experiences.\n\nCurrently, I work at easypay, a fintech company, where I lead product design and contribute as a product manager. In this portfolio, I’ll share selected use cases that highlight my process, from concept to execution, and how design decisions shaped real business outcomes."
+  },
+  "indice_titulo": "Contents",
+  "projetos": [
+    {
+      "ancora": "design-system",
+      "nome_menu": "Design System",
+      "titulo": "Design System",
+      "texto": "For me, a design system is more than just a library of components — it’s about bringing structure, consistency, and efficiency to product design. By organizing patterns and rules in one place, I make sure teams can move faster, keep interfaces coherent, and scale design without losing quality.",
+      "imagem_lateral": "",
+      "blocos": [
+        {
+          "_block": "imagem",
+          "titulo": "",
+          "imagem": "media/design-system.webp",
+          "alt": "Design system pages: typography, form elements and navigation",
+          "altura_telemovel": 250,
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "ancora": "backoffice",
+      "nome_menu": "Backoffice easypay",
+      "titulo": "Backoffice easypay",
+      "texto": "At easypay, I worked on the redesign of the backoffice, focusing on building interfaces fully supported by our design system. This process involved close collaboration with the development team, ensuring consistency, scalability, and technical feasibility at every stage.\n\nFrom defining components to refining flows, the project highlights how a strong design system and teamwork can turn complex operations into intuitive tools.",
+      "imagem_lateral": "",
+      "blocos": [
+        {
+          "_block": "imagem",
+          "titulo": "New version",
+          "imagem": "media/backoffice-novo.webp",
+          "alt": "New backoffice, single payments list",
+          "altura_telemovel": 540,
+          "legenda": ""
+        },
+        {
+          "_block": "imagem",
+          "titulo": "Old version",
+          "imagem": "media/backoffice-antigo.webp",
+          "alt": "Old backoffice",
+          "altura_telemovel": 540,
+          "legenda": ""
+        },
+        {
+          "_block": "destaques",
+          "titulo": "The new redesign for the sidebar",
+          "itens": [
+            {
+              "titulo": "Improved organization:",
+              "texto": "Items are restructured into clear categories, making navigation faster and more intuitive."
+            },
+            {
+              "titulo": "Refined visuals:",
+              "texto": "Updated colors, icons, and typography bring consistency with the design system and enhance readability."
+            },
+            {
+              "titulo": "Focused clarity:",
+              "texto": "Key information is easier to find, with a layout centered on what matters most to users."
+            }
+          ]
+        },
+        {
+          "_block": "imagem",
+          "titulo": "",
+          "imagem": "media/backoffice-sidebar.webp",
+          "alt": "Laptop showing the new sidebar",
+          "altura_telemovel": 0,
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "ancora": "checkout",
+      "nome_menu": "Checkout easypay",
+      "titulo": "Checkout",
+      "texto": "The checkout is one of the most critical moments in any digital product — it’s where intent becomes action. A well-designed checkout not only builds trust but also makes the payment process quick and effortless.\n\nBy simplifying steps, using clear visual cues, and removing friction, design plays a key role in helping users complete their payments smoothly and confidently.",
+      "imagem_lateral": "",
+      "blocos": [
+        {
+          "_block": "imagem",
+          "titulo": "Figma boards",
+          "imagem": "media/checkout-figma.webp",
+          "alt": "Checkout boards in Figma",
+          "altura_telemovel": 300,
+          "legenda": ""
+        },
+        {
+          "_block": "imagem",
+          "titulo": "Mockup",
+          "imagem": "media/checkout-mockup.webp",
+          "alt": "Checkout on laptop and phone",
+          "altura_telemovel": 0,
+          "legenda": ""
+        },
+        {
+          "_block": "imagem",
+          "titulo": "Old version of checkout",
+          "imagem": "media/checkout-antigo.webp",
+          "alt": "Old checkout",
+          "altura_telemovel": 0,
+          "legenda": ""
+        },
+        {
+          "_block": "destaques",
+          "titulo": "The new redesign for the checkout",
+          "itens": [
+            {
+              "titulo": "Payment methods in focus:",
+              "texto": "Clearer presentation of available options, helping users choose faster and with confidence."
+            },
+            {
+              "titulo": "Reduced friction:",
+              "texto": "A streamlined flow with fewer obstacles, making the payment process smoother from start to finish."
+            },
+            {
+              "titulo": "Enhanced design:",
+              "texto": "A full-width, visually engaging layout that feels modern and immersive, instead of a small, confined box."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ancora": "zable",
+      "nome_menu": "Zable card",
+      "titulo": "Zable card",
+      "texto": "Zable Card is a credit card company based in London, where I supported the team by designing app interfaces, illustrations, and a scalable design system.\n\nThis collaboration strengthened the product’s usability and brand presence, ensuring a cohesive experience across channels.",
+      "imagem_lateral": "",
+      "blocos": [
+        {
+          "_block": "imagem",
+          "titulo": "Design system",
+          "imagem": "media/zable-design-system.webp",
+          "alt": "Zable design system in Figma",
+          "altura_telemovel": 0,
+          "legenda": ""
+        },
+        {
+          "_block": "ecras",
+          "titulo": "Onboarding flow",
+          "fundo": "#f1f1f1",
+          "moldura": true,
+          "ecras": [
+            {
+              "imagem": "media/onboarding-1.webp",
+              "alt": "Zable onboarding, ecrã 1"
+            },
+            {
+              "imagem": "media/onboarding-2.webp",
+              "alt": "Zable onboarding, ecrã 2"
+            },
+            {
+              "imagem": "media/onboarding-3.webp",
+              "alt": "Zable onboarding, ecrã 3"
+            }
+          ],
+          "legenda": ""
+        },
+        {
+          "_block": "ecras",
+          "titulo": "General transactions flow",
+          "fundo": "#f1f1f1",
+          "moldura": true,
+          "ecras": [
+            {
+              "imagem": "media/transacoes-1.webp",
+              "alt": "Zable transactions, ecrã 1"
+            },
+            {
+              "imagem": "media/transacoes-2.webp",
+              "alt": "Zable transactions, ecrã 2"
+            },
+            {
+              "imagem": "media/transacoes-3.webp",
+              "alt": "Zable transactions, ecrã 3"
+            }
+          ],
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "ancora": "biocol",
+      "nome_menu": "Biocol Labs",
+      "titulo": "Biocol Labs - Website and Packaging",
+      "texto": "At biocol labs, I contributed to a wide range of design initiatives — from packaging and 3D product visuals to website design, ads, and newsletters.\n\nWorking with a company expanding its presence in the U.S., design played a key role in communicating quality, consistency, and brand identity across every touchpoint.",
+      "imagem_lateral": "media/biocol-caixa.webp",
+      "blocos": [
+        {
+          "_block": "ecras",
+          "titulo": "Mobile-first Landing Page",
+          "fundo": "#c6ebf7",
+          "moldura": false,
+          "ecras": [
+            {
+              "imagem": "media/landing-1.webp",
+              "alt": "Biocol landing page, ecrã 1"
+            },
+            {
+              "imagem": "media/landing-2.webp",
+              "alt": "Biocol landing page, ecrã 2"
+            },
+            {
+              "imagem": "media/landing-3.webp",
+              "alt": "Biocol landing page, ecrã 3"
+            }
+          ],
+          "legenda": "Designing websites and ad-focused landing pages that combine clarity, conversion, and strong visual impact."
+        },
+        {
+          "_block": "imagem",
+          "titulo": "Mobile-first Landing Page",
+          "imagem": "media/biocol-embalagem.webp",
+          "alt": "Flat packaging artwork",
+          "altura_telemovel": 310,
+          "legenda": "Leading packaging design from concept to print, collaborating with the team to refine details, validate colors, and deliver a final product true to the brand vision."
+        }
+      ]
+    },
+    {
+      "ancora": "oak-valley",
+      "nome_menu": "Oak Valley",
+      "titulo": "OAK Valley houses",
+      "texto": "Oak Valley Houses is a website designed to showcase rental apartments with a clear, sophisticated aesthetic. The layout emphasizes photography and visual storytelling, making it easy for visitors to explore spaces while inspiring a sense of desire to rent.",
+      "imagem_lateral": "",
+      "blocos": [
+        {
+          "_block": "grelha",
+          "itens": [
+            {
+              "imagem": "media/oak-rascunho.webp",
+              "titulo": "From scratch",
+              "texto": "Every project starts with ideas on paper. Sketching UX flows and concepts early helps define structure before moving into design."
+            },
+            {
+              "imagem": "media/oak-website.webp",
+              "titulo": "Website design",
+              "texto": "Elegant fonts and a refined color palette create a clear, sophisticated look that enhances usability and brand presence."
+            },
+            {
+              "imagem": "media/oak-icones.webp",
+              "titulo": "Iconography",
+              "texto": "Thoughtful icons bring clarity and personality, making it easy to identify amenities and features at a glance."
+            },
+            {
+              "imagem": "media/oak-codigo.webp",
+              "titulo": "Code",
+              "texto": "Beyond design, I also work with CSS and HTML on WordPress, ensuring that layouts and interactions are implemented with precision."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rodape": {
+    "contacto": "Reach me at",
+    "topo": "Back to the top",
+    "direitos": "All Rights Reserved"
+  }
+}
