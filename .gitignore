@@ -2,3 +2,4 @@ _site/
 *.zip
 .DS_Store
 __pycache__/
+Claude outputs/
